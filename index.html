@@ -1,20 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Schwimmen lernen</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>Wilkommen zu meinser schwimm webseite </h1>
-    <h2>schwimmarten</h2>
-    <ul>
-        <li class="swim-style" onclick="window.location.href='rustschwimmen.html'">Rustschwimmen</li>
-        <li class="swim-style" onclick="window.location.href='rueckenschwimmen.html'">Rückenschwimmen</li>
-        <li class="swim-style" onclick="window.location.href=' kraulschwimmen.html'">Kraulschwimmen</li>
-        <li class="swim-style" onclick="window.location.href='schmetterlingsschwimmen.html'">Schmetterlingsschwimmen</li>
-    </ul>
-    
+<body class="home-page">
+    <header class="hero">
+        <h1>Willkommen auf meiner Schwimm-Webseite!</h1>
+        <p>Hier findest du Informationen zu Schwimmarten, Training, Wettkämpfen und Sicherheit im Wasser.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Schwimmarten</h2>
+            <ul>
+                <li><span class="subpage-link" onclick="window.location.href='Brustschwimmen.html'">Brustschwimmen</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Rückenschwimmen.html'">Rückenschwimmen</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Kraulschwimmen.html'">Kraulschwimmen</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Schmetterlingsschwimmen.html'">Schmetterlingsschwimmen</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Training und Technik</h2>
+            <ul>
+                <li><span class="subpage-link" onclick="window.location.href='Schwimmtechnik.html'">Die richtige Schwimmtechnik</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Trainingsplan.html'">Ein einfacher Trainingsplan</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Aufwaermen.html'">Aufwärmen vor dem Schwimmen</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Wettkämpfe</h2>
+            <ul>
+                <li><span class="subpage-link" onclick="window.location.href='Wettkampfregeln.html'">Regeln beim Schwimmwettkampf</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Schwimmstrecken.html'">Schwimmstrecken und Distanzen</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Start-und-Wende.html'">Startsprung und Wende</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Sicherheit im Wasser</h2>
+            <ul>
+                <li><span class="subpage-link" onclick="window.location.href='Baderegeln.html'">Wichtige Baderegeln</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Sicher-im-Wasser.html'">Sicher im Wasser unterwegs</span></li>
+                <li><span class="subpage-link" onclick="window.location.href='Schwimmausruestung.html'">Schwimmausrüstung</span></li>
+            </ul>
+        </section>
+    </main>
 </body>
 </html>

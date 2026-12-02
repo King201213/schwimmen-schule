@@ -1,0 +1,107 @@
+body { /* Grundgestaltung aller Seiten, die diese CSS-Datei laden. */
+    margin: 0; /* Entfernt den standardmäßigen Außenabstand des Browsers. */
+    color: #1f2933; /* Gut lesbare dunkle Textfarbe. */
+    font-family: Arial, sans-serif; /* Verwendet Arial oder eine ähnliche Ersatzschrift. */
+    line-height: 1.6; /* Gibt den Textzeilen etwas Luft. */
+    background: linear-gradient(180deg, #eaf7fc, #f7fcff); /* Heller Wasserfarben-Verlauf im Hintergrund. */
+}
+
+header { /* Gestaltung für den Kopfbereich einer Unterseite. */
+    padding: 2.5rem 1rem; /* Innenabstand: oben/unten, dann links/rechts. */
+    color: white; /* Helle Schrift auf dem dunklen Hintergrund. */
+    text-align: center; /* Zentriert den Inhalt des Kopfbereichs. */
+    background-image: linear-gradient(135deg, rgb(2 62 138 / 82%), rgb(0 119 182 / 72%)), url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20251016_124310_The_first_year-round_indoor_swimming_pool_in_Piotrk%C3%B3w_Trybunalski._School_10_them._Miko%C5%82aj_Rej._Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg/1280px-20251016_124310_The_first_year-round_indoor_swimming_pool_in_Piotrk%C3%B3w_Trybunalski._School_10_them._Miko%C5%82aj_Rej._Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg"); /* Farbverlauf über einem CC0-Foto von WrS.tm.pl. */
+    background-position: center; /* Zeigt den mittleren Bildbereich. */
+    background-size: cover; /* Füllt den Kopfbereich mit dem Bild, ohne es zu verzerren. */
+}
+
+header h1 { /* Überschrift im Kopfbereich. */
+    margin: 0; /* Entfernt den standardmäßigen Außenabstand der Überschrift. */
+    font-size: clamp(2rem, 5vw, 3rem); /* Passt die Größe an den Bildschirm an, mit Mindest- und Höchstwert. */
+}
+
+header p { /* Kurzer Einführungstext im Kopfbereich. */
+    max-width: 42rem; /* Hält die Zeilen angenehm lesbar. */
+    margin: 0.75rem auto 0; /* Abstand nach oben und zentrierte Ausrichtung. */
+    color: #eaf7fc; /* Heller Text auf dem blauen Verlauf. */
+    font-size: 1.1rem; /* Etwas größer als der normale Fließtext. */
+}
+
+main { /* Begrenzter, zentrierter Bereich für den Hauptinhalt. */
+    max-width: 850px; /* Verhindert, dass Text auf großen Bildschirmen zu breit wird. */
+    margin: 2rem auto; /* Abstand oben/unten; auto zentriert den Bereich links/rechts. */
+    padding: 2rem; /* Platz zwischen Inhalt und Rand des weißen Bereichs. */
+    border-radius: 14px; /* Rundet die Ecken des Inhaltsbereichs ab. */
+    background-color: white; /* Hebt den Inhalt mit einem weißen Hintergrund hervor. */
+    box-shadow: 0 8px 24px rgb(2 62 138 / 10%); /* Fügt einen leichten Schatten hinzu. */
+}
+
+.page-photo { /* Äußerer Rahmen für ein erklärendes Bild und seine Quellenangabe. */
+    margin: 0 0 2rem; /* Entfernt den oberen Abstand und lässt unten Platz zum Text. */
+}
+
+.page-photo img { /* Einheitliche Darstellung der Unterseiten-Bilder. */
+    display: block; /* Verhindert einen kleinen Leerraum unter dem Bild. */
+    width: 100%; /* Passt das Bild an die Breite des Inhaltsbereichs an. */
+    max-height: 360px; /* Verhindert, dass ein Bild zu hoch wird. */
+    border-radius: 12px; /* Rundet die Bildecken ab. */
+    object-fit: cover; /* Schneidet bei Bedarf etwas ab, statt das Bild zu verzerren. */
+}
+
+.page-photo img.safety-symbol { /* Zeigt ein quadratisches Warnsymbol vollständig an. */
+    max-width: 300px; /* Hält das Symbol kleiner als die Fotos. */
+    margin: 0 auto; /* Zentriert das Symbol im Inhaltsbereich. */
+    object-fit: contain; /* Zeigt das ganze Warnzeichen ohne Zuschneiden. */
+}
+
+.page-photo figcaption { /* Bildunterschrift mit Beschreibung und Urheberangabe. */
+    margin-top: 0.5rem; /* Kleiner Abstand zwischen Bild und Bildunterschrift. */
+    color: #526576; /* Dezente, aber lesbare Farbe für die Quellenzeile. */
+    font-size: 0.85rem; /* Etwas kleinere Schrift als der Haupttext. */
+}
+
+.page-photo figcaption a { /* Links in den Quellenangaben. */
+    font-weight: normal; /* Verhindert, dass die ganze Quellenzeile fett wirkt. */
+    text-decoration: underline; /* Macht die Quellenlinks deutlich erkennbar. */
+}
+
+.back-link { /* Gestaltung des Links zurück zur Startseite. */
+    display: inline-block; /* Lässt den Link wie eine kleine Schaltfläche aussehen. */
+    margin-bottom: 1rem; /* Abstand zum Inhalt darunter. */
+    padding: 0.5rem 0.85rem; /* Platz um den Linktext herum. */
+    border-radius: 999px; /* Rundet die Schaltfläche pillenförmig ab. */
+    background-color: #eaf7fc; /* Heller blauer Hintergrund. */
+}
+
+h1,
+h2 { /* Einheitliche Überschriftenfarbe. */
+    color: #023e8a; /* Dunkelblau passend zum Schwimmthema. */
+}
+
+h2 { /* Zusätzliche Gestaltung für Unterüberschriften. */
+    padding-bottom: 0.4rem; /* Kleiner Abstand zwischen Überschrift und Trennlinie. */
+    border-bottom: 2px solid #eaf7fc; /* Helle Linie unter der Überschrift. */
+}
+
+p,
+li { /* Angenehmer Zeilenabstand für Text und Listen. */
+    line-height: 1.7; /* Macht längere Texte leichter lesbar. */
+}
+
+section { /* Abstand zwischen Inhaltsabschnitten. */
+    margin-bottom: 1.5rem; /* Fügt Platz unter jedem Abschnitt ein. */
+}
+
+a { /* Grundaussehen von Links. */
+    color: #0077b6; /* Ozeanblaue Linkfarbe. */
+    font-weight: 600; /* Hebt Links leicht vom normalen Text ab. */
+    text-decoration: none; /* Entfernt die standardmäßige Unterstreichung. */
+    transition: color 0.2s ease; /* Lässt Farbänderungen weich ablaufen. */
+}
+
+a:hover { /* Aussehen eines Links beim Darüberfahren mit der Maus. */
+    color: #d32f2f; /* Wechselt die Linkfarbe zu Rot. */
+    text-decoration: underline; /* Unterstreicht den Link als Hover-Hinweis. */
+}
+
+

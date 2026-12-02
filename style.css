@@ -1,0 +1,84 @@
+.home-page { /* Diese Regeln gestalten nur den Inhalt in <body class="home-page">. */
+    font-family: Arial, sans-serif; /* Arial ist die Schrift; sans-serif ist die Ersatzschrift. */
+    line-height: 1.6; /* Zeilenhöhe: 1,6-mal so groß wie die Schrift. */
+    margin: 0; /* Entfernt den Außenabstand, den der Browser sonst standardmäßig setzt. */
+    padding: 0; /* Entfernt den Innenabstand des body-Elements. */
+    color: #1f2933; /* Standard-Textfarbe für die ganze Seite. */
+    background: linear-gradient(180deg, #eaf7fc 0%, #f7fcff 100%); /* Hellblauer Verlauf von oben nach unten. */
+}
+
+.home-page .hero { /* Kopfbereich mit Überschrift und Begrüßungstext. */
+    padding: 3.5rem 1.25rem 4rem; /* Innenabstand: oben, links/rechts, unten. */
+    color: white; /* Macht den Text im Kopfbereich weiß. */
+    text-align: center; /* Zentriert den Text. */
+    background-image: linear-gradient(135deg, rgb(2 62 138 / 82%), rgb(0 119 182 / 72%)), url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20251016_124310_The_first_year-round_indoor_swimming_pool_in_Piotrk%C3%B3w_Trybunalski._School_10_them._Miko%C5%82aj_Rej._Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg/1280px-20251016_124310_The_first_year-round_indoor_swimming_pool_in_Piotrk%C3%B3w_Trybunalski._School_10_them._Miko%C5%82aj_Rej._Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg"); /* Farbverlauf über einem CC0-Foto von WrS.tm.pl. */
+    background-position: center; /* Zeigt den mittleren Bildbereich. */
+    background-size: cover; /* Füllt den Kopfbereich mit dem Bild, ohne es zu verzerren. */
+}
+
+.home-page .hero h1 { /* Hauptüberschrift im Kopfbereich. */
+    margin: 0 0 0.75rem; /* Kein Abstand oben; etwas Abstand unter der Überschrift. */
+    font-size: clamp(2rem, 5vw, 3rem); /* Passt sich dem Bildschirm an, bleibt aber zwischen 2rem und 3rem. */
+    line-height: 1.15; /* Hält die Zeilen der großen Überschrift relativ kompakt. */
+}
+
+.home-page .hero p { /* Einführungstext unter der Hauptüberschrift. */
+    max-width: 42rem; /* Verhindert, dass eine Textzeile zu lang wird. */
+    margin: 0 auto; /* Kein Außenabstand oben/unten; auto zentriert den Textblock. */
+    color: #eaf7fc; /* Sehr helles Blau für den Text auf dem dunklen Hintergrund. */
+    font-size: 1.1rem; /* Etwas größer als die normale Schrift. */
+}
+
+.home-page main { /* Raster, in dem die vier Themen-Karten angeordnet werden. */
+    display: grid; /* Ordnet die Karten mit CSS Grid in einem Raster an. */
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); /* Fügt passende Spalten ein: mindestens 230px, der Rest wird geteilt. */
+    gap: 1.25rem; /* Abstand zwischen den Karten, horizontal und vertikal. */
+    max-width: 1100px; /* Begrenzung der Breite auf großen Bildschirmen. */
+    margin: -1.5rem auto 0; /* Zieht die Karten leicht über den Kopfbereich; auto zentriert sie. */
+    padding: 0 1.25rem 3rem; /* Innenabstand: oben, links/rechts, unten. */
+}
+
+.home-page section { /* Aussehen jeder einzelnen Themen-Karte. */
+    padding: 1.5rem; /* Platz zwischen Kartenrand und Inhalt. */
+    border-top: 5px solid #48cae4; /* Türkiser Streifen am oberen Kartenrand. */
+    border-radius: 14px; /* Rundet die Kartenecken ab. */
+    background-color: white; /* Weißer Kartenhintergrund. */
+    box-shadow: 0 8px 24px rgb(2 62 138 / 10%); /* Dezenter Schatten: seitlich, nach unten, weich und durchsichtig. */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Animiert Bewegung und Schatten weich über 0,2 Sekunden. */
+}
+
+.home-page section:hover { /* Wird angewendet, wenn der Mauszeiger über einer Karte ist. */
+    transform: translateY(-4px); /* Bewegt die Karte 4px nach oben. */
+    box-shadow: 0 12px 28px rgb(2 62 138 / 16%); /* Macht den Schatten etwas stärker. */
+}
+
+.home-page h2 { /* Überschriften innerhalb der Karten. */
+    margin: 0 0 1rem; /* Kein Abstand oben; Abstand unter der Überschrift. */
+    padding-bottom: 0.5rem; /* Platz zwischen Überschrift und Trennlinie. */
+    border-bottom: 2px solid #eaf7fc; /* Helle Linie unter der Überschrift. */
+    color: #023e8a; /* Dunkelblaue Schrift. */
+    font-size: 1.25rem; /* Etwas größer als normaler Text. */
+}
+
+.home-page ul { /* Entfernt die Standardabstände und Aufzählungspunkte der Linklisten. */
+    margin: 0; /* Entfernt den Außenabstand der Liste. */
+    padding: 0; /* Entfernt den Einzug der Liste. */
+    list-style: none; /* Blendet die Aufzählungspunkte aus. */
+}
+
+.home-page li + li { /* Fügt zwischen aufeinanderfolgenden Listeneinträgen Abstand ein. */
+    margin-top: 0.65rem; /* Abstand oberhalb jedes Listeneintrags außer dem ersten. */
+}
+
+.home-page .subpage-link { /* Grundaussehen der klickbaren Texte. */
+    display: inline-block; /* Bleibt im Textfluss, lässt sich aber wie ein eigener kleiner Block gestalten. */
+    color: #0077b6; /* Blaue Textfarbe. */
+    font-weight: 600; /* Macht den Text etwas kräftiger. */
+    cursor: pointer; /* Zeigt beim Darüberfahren die Klick-Hand. */
+    transition: color 0.2s ease; /* Lässt nur die Farbänderung weich ablaufen. */
+}
+
+.home-page .subpage-link:hover { /* Aussehen des Textes beim Darüberfahren mit der Maus. */
+    color: #d32f2f; /* Wechselt die Textfarbe zu Rot. */
+    text-decoration: underline; /* Unterstreicht den Text. */
+}
