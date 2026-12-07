@@ -92,6 +92,35 @@ section { /* Abstand zwischen Inhaltsabschnitten. */
     margin-bottom: 1.5rem; /* Fügt Platz unter jedem Abschnitt ein. */
 }
 
+.table-wrapper { /* Ermöglicht waagerechtes Scrollen bei kleinen Bildschirmen. */
+    overflow-x: auto; /* Zeigt bei Bedarf eine horizontale Bildlaufleiste an. */
+}
+
+table { /* Gestaltet die Tabelle als übersichtliche Trainingsübersicht. */
+    width: 100%; /* Nutzt die verfügbare Breite des Inhaltsbereichs. */
+    border-collapse: collapse; /* Entfernt Abstände zwischen einzelnen Tabellenrahmen. */
+}
+
+th,
+td { /* Einheitlicher Abstand und Rahmen für Tabellenzellen. */
+    padding: 0.75rem; /* Sorgt für ausreichend Platz um den Tabelleninhalt. */
+    border: 1px solid #d9edf7; /* Heller Rahmen passend zum Wasserfarbschema. */
+    text-align: left; /* Richtet den Inhalt linksbündig aus. */
+}
+
+thead th { /* Gestaltung der Tabellenüberschriften. */
+    color: white; /* Weiße Schrift auf dem dunklen Tabellenkopf. */
+    background-color: #0077b6; /* Ozeanblaue Kopfzeile. */
+}
+
+tbody th { /* Macht die Beschriftung der einzelnen Zeilen deutlicher. */
+    color: #023e8a; /* Dunkelblaue Schrift für die Zeilenüberschriften. */
+}
+
+tbody tr { /* Alle Tabellenabschnitte erhalten dieselbe Farbe. */
+    background-color: #f2fafd; /* Sehr heller blauer Hintergrund. */
+}
+
 a { /* Grundaussehen von Links. */
     color: #0077b6; /* Ozeanblaue Linkfarbe. */
     font-weight: 600; /* Hebt Links leicht vom normalen Text ab. */
