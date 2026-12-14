@@ -75,7 +75,7 @@ main { /* Begrenzter, zentrierter Bereich für den Hauptinhalt. */
 
 h1,
 h2 { /* Einheitliche Überschriftenfarbe. */
-    color: #023e8a; /* Dunkelblau passend zum Schwimmthema. */
+    color: white; /* Dunkelblau passend zum Schwimmthema. */
 }
 
 h2 { /* Zusätzliche Gestaltung für Unterüberschriften. */
